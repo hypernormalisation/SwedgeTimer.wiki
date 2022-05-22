@@ -2,7 +2,7 @@ SwedgeTimer is a discrete addon for Wow BCC, providing a responsive and efficien
 
 To see the ways of installing the addon, see [[Installation]].
 
-For why to use SwedgeTimer, see [[Why use SwedgeTimer?]].
+For why to use SwedgeTimer, see [[Why use SwedgeTimer]].
 
 If you don't understand any of the settings in the menu, see [[Settings explained]].
 
