@@ -1,5 +1,5 @@
 - [Home](https://github.com/hypernormalisation/SwedgeTimer/wiki)
 - [[Installation]]
-- [[Why use SwedgeTimer?]]
+- [[Why use SwedgeTimer]]
 - [[Settings explained]]
 - [[How SwedgeTimer handles lag]]
