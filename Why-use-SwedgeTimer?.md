@@ -17,4 +17,4 @@ SwedgeTimer correctly resets the paladin's swing timer upon any relevant ability
 - Flash of Light
 - Turn Evil/Undead
 
-SwedgeTimer also understands that if a player is channeling a cast when the swing timer reaches zero, but then the ability is cancelled, the player's swing timer is still reset.
+SwedgeTimer also understands that if a player is channeling a cast when the swing timer reaches zero, but then the ability is cancelled, the player's swing timer is still reset at the point of the cast starting.
