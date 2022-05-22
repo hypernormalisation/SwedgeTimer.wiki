@@ -1,5 +1,3 @@
-# Why use SwedgeTimer?
-
 Prior to SwedgeTimer, most ret paladins in BCC typically used WeakAura-based swing timer bars.
 Moving to SwedgeTimer offers some advantages for the player in both PvE and PvP scenarios.
 
