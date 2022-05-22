@@ -1,2 +1,4 @@
 - [Home](https://github.com/hypernormalisation/SwedgeTimer/wiki)
 - [[Why use SwedgeTimer?]]
+- [[Settings explained]]
+- [[How SwedgeTimer handles lag]]
