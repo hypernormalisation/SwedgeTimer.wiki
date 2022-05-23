@@ -5,8 +5,10 @@ Moving to SwedgeTimer offers some advantages for the player in both PvE and PvP 
 
 The WeakAuras swing timer is built to rely on the UNIT_ATTACK_SPEED triggers in the WoW API that broke in the Zul Aman patch, and have 
 not been fixed.
-This can be partially fixed through the use of the [ZA Patch Fixer WA](https://wago.io/JX6qRruId), which when installed modifies other WeakAuras in-place to use the alternate 
+This can be partially fixed through the use of the [ZA Patch Fixer WA](https://wago.io/JX6qRruId), which when installed modifies other WeakAuras in-place to use the alternate UNIT_AURA triggers.
+
 While this fixes many haste issues with the swing timer, there do exist edge cases that remain broken, and the fix can cause [taint issues](https://www.townlong-yak.com/taint.log/about).
+The UNIT_AURA triggers can update before the attack speed changes in the WoW API, leading to unexpected behaviour in WeakAuras with the ZA Patch Fix installed.
 
 SwedgeTimer is built from the ground up to use alternate triggers that can still efficiently provide a full description of the player's current state, in ways that automatically account for the limitations of the WoW API.
 
