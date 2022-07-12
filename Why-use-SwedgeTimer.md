@@ -60,3 +60,10 @@ SwedgeTimer keeps track of your world latency, and can compare it to the time re
 Using this information, SwedgeTimer can detect late twists before they happen, alerting the user that they are locked into a Seal of Command swing before they ruin their twist with a late Seal of Blood cast.
 
 ![image](https://user-images.githubusercontent.com/52763122/169719858-db6d28da-6262-409b-be04-8cad7ffcad14.png)
+
+## Twist Deadzone
+
+SwedgeTimer allows the user to visualise the period in their swing where it may be too late to twist due to latency.
+In conjunction with the lag alert system, this allows the user to prevent themselves from swinging in command more reliably.
+
+![image](https://user-images.githubusercontent.com/52763122/173918367-7c92aef6-6f87-4f42-a2e7-d13ed5148315.png)
