@@ -41,7 +41,7 @@ SwedgeTimer handles crusader haste snapshotting implicitly, meaning no need to m
 
 ## Configurable appearance
 
-If a user wishes to customise the appearance of their chosen WeakAura swing timer, the configuration inside WeakAuras is very flexible, but messy.
+If a user wishes to customise the appearance of their chosen WeakAura swing timer, the configuration inside WeakAuras is very flexible, but can be difficult for new users to keep track of and control.
 This customisation must be done by the user each time the WeakAura author updates their release, as there is no way to persist appearance customisation in WeakAuras.
 
 ![image](https://user-images.githubusercontent.com/52763122/169719676-276a6cb9-d1eb-433a-8920-93e494319cc0.png)
