@@ -34,7 +34,6 @@ Seal of the Crusader (SotC) uses haste snapshotting to prevent taking advantage 
 This means that when you begin a swing outside of SotC, casting it midswing will not shorten the remaining duration of the swing (and vice versa with leaving SotC)
 
 The WeakAuras swing timer does not account for this, and will update your haste as soon as you switch seals, showing the wrong swing timer information until the next swing when the snapshotting falls off.
-This has been brought to the attention of the WeakAura developers by members of the ret community but a fix is not forthcoming.
 As such, rets commonly use a patched version of WeakAuras, with the patched `generictrigger.lua` file being available on the Light Club and other paladin discords.
 
 SwedgeTimer handles crusader haste snapshotting implicitly, meaning no need to manually patch WeakAuras after every release for users, and no need for the patch maintainers to ensure compatibility with new WeakAura versions.
